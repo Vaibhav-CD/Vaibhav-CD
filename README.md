@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Vaibhav C D
+# Hi, I'm Vaibhav C D
 
 **B.Tech in Mathematics & Computing** · Minor in **Data Science & AI** @ **IIT Guwahati** 🇮🇳  
 Incoming **Advanced Developer Intern @ Samsung**
@@ -11,16 +11,16 @@ Incoming **Advanced Developer Intern @ Samsung**
 
 ---
 
-### 🚀 About Me
-- 🎓 **IIT Guwahati** — B.Tech Mathematics & Computing (`8.45` CGPA) · Minor in Data Science & AI (`9.0` CGPA) · *Branch Change Awardee*
-- 💼 Upcoming **Advanced Developer Intern @ Samsung**
-- 🏆 **Flipkart GRID 8.0** National Semi-Finalist · **Meta AI Developer Hackathon** Shortlist (Top 20k worldwide)
-- 🥇 **ATF 2025 Stage 2** (Top 8th percentile among 2.5L+ participants) · **PTC Coding Contest** 2nd Runner Up
-- 🤝 **Senior Secretary, DAAN Council 2026-27** — Outreach In-Charge for **Dakshana Foundation** (NGO)
+###  About Me
+-  **IIT Guwahati** — B.Tech Mathematics & Computing (`8.45` CGPA) · Minor in Data Science & AI (`9.0` CGPA) · *Branch Change Awardee*
+-  Upcoming **Advanced Developer Intern @ Samsung**
+-  **Flipkart GRID 8.0** National Semi-Finalist · **Meta AI Developer Hackathon** Shortlist (Top 20k worldwide)
+-  **ATF 2025 Stage 2** (Top 8th percentile among 2.5L+ participants) · **PTC Coding Contest** 2nd Runner Up
+-  **Senior Secretary, DAAN Council 2026-27** — Outreach In-Charge for **Dakshana Foundation** (NGO)
 
 ---
 
-### 🛠️ Featured Projects
+###  Featured Projects
 - **[SmartINK](https://github.com/Vaibhav-CD/SmartINK)** — Spatial AI canvas combining digital ink with real-time math evaluation & Llama intelligence *(Meta AI Hackathon Shortlist)*
 - **[LearnSched](https://github.com/Vaibhav-CD/LearnSched)** — Adaptive OS CPU scheduler powered by Deep Q-Learning (`PyTorch` · `Gymnasium`)
 - **[FoodBuddy](https://bit.ly/FoodBuddy-copilot)** — AI-native food co-pilot with OCR & voice input (`React.js` · `Tesseract.js` · `Firebase` · `Gemini API`)
@@ -29,7 +29,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 
 ---
 
-### ⚙️ Languages & Tools
+###  Languages & Tools
 
 <div align="center">
 
@@ -56,7 +56,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 
 ---
 
-### 🤝 Connect with Me
+###  Connect with Me
 
 <div align="center">
 
@@ -76,3 +76,5 @@ Incoming **Advanced Developer Intern @ Samsung**
   <img src="https://streak-stats.demolab.com?user=Vaibhav-CD&theme=tokyonight&hide_border=true" height="165" alt="Vaibhav-CD's GitHub Streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhav-CD&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </div>
+
+<div> **The world belongs to those who believe in their intelligence.**</div>
