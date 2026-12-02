@@ -16,7 +16,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 - 💼 Upcoming **Advanced Developer Intern @ Samsung**
 - 🏆 **Flipkart GRID 8.0** National Semi-Finalist · **Meta AI Developer Hackathon** Shortlist (Top 20k worldwide)
 - 🥇 **ATF 2025 Stage 2** (Top 8th percentile among 2.5L+ participants) · **PTC Coding Contest** 2nd Runner Up
-- 🤝 **Junior Secretary, DAAN Council** — Outreach In-Charge for **Dakshana Foundation** (NGO)
+- 🤝 **Senior Secretary, DAAN Council 2026-27** — Outreach In-Charge for **Dakshana Foundation** (NGO)
 
 ---
 
