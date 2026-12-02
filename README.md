@@ -74,7 +74,6 @@ Incoming **Advanced Developer Intern @ Samsung**
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Vaibhav-CD&theme=tokyonight&hide_border=true" height="165" alt="Vaibhav-CD's GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhav-CD&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </div>
 
 <div> **The world belongs to those who believe in their intelligence.**</div>
