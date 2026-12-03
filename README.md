@@ -12,7 +12,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 ---
 
 ###  About Me
--  **IIT Guwahati** — B.Tech Mathematics & Computing (`8.45` CGPA) · Minor in Data Science & AI (`9.0` CGPA) · *Branch Change Awardee*
+-  **IIT Guwahati** — B.Tech Mathematics & Computing (`8.5` CGPA) · Minor in Data Science & AI (`9.0` CGPA) · *Branch Change Awardee*
 -  Upcoming **Advanced Developer Intern @ Samsung**
 -  **Flipkart GRID 8.0** National Semi-Finalist · **Meta AI Developer Hackathon** Shortlist (Top 20k worldwide)
 -  **ATF 2025 Stage 2** (Top 8th percentile among 2.5L+ participants) · **PTC Coding Contest** 2nd Runner Up
