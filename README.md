@@ -16,7 +16,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 -  Upcoming **Advanced Developer Intern @ Samsung**
 -  **Flipkart GRID 8.0** National Semi-Finalist · **Meta AI Developer Hackathon** Shortlist (Top 20k worldwide)
 -  **ATF 2025 Stage 2** (Top 8th percentile among 2.5L+ participants) · **PTC Coding Contest** 2nd Runner Up
--  **Senior Secretary, DAAN Council 2026-27** — Outreach In-Charge for **Dakshana Foundation** (NGO)
+-  **Senior Secretary, DAAN Council 2026-27** — Outreach In-Charge for **[Dakshana Foundation](https://www.dakshana.org/dakshana_scholars/vaibhav-c-d/)** (NGO)
 
 ---
 
@@ -65,7 +65,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 [![Email](https://img.shields.io/badge/Email-vaibhavcdiitg@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavcdiitg@gmail.com)
 [![YouTube](https://img.shields.io/badge/YouTube-@vaibhavcd8378-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@vaibhavcd8378)
 [![Instagram](https://img.shields.io/badge/Instagram-@vaibhavcd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vaibhavcd)
-
+[![Dakshana](https://img.shields.io/badge/Dakshana-Scholar-2E7D32?style=for-the-badge&logo=googlescholar&logoColor=white)](https://www.dakshana.org/dakshana_scholars/vaibhav-c-d/)
 </div>
 
 ---
