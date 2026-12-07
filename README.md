@@ -9,7 +9,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 
 <br /><br />
 
-<img src="./assets/terminal-portrait.png" alt="vaibz@github:~$ ./portrait.sh" width="540" />
+<img src="./assets/terminal-portrait.png" alt="vaibz@github:~$ ./portrait.sh" width="520" />
 
 </div>
 
