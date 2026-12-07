@@ -5,7 +5,11 @@
 **B.Tech in Mathematics & Computing** · Minor in **Data Science & AI** @ **IIT Guwahati** 🇮🇳  
 Incoming **Advanced Developer Intern @ Samsung**
 
-<img src="https://komarev.com/ghpvc/?username=Vaibhav-CD&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+<img src="[https://komarev.com/ghpvc/?username=Vaibhav-CD&label=Profile%20Views&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=Vaibhav-CD&label=Profile%20Views&color=0e75b6&style=flat-square)" alt="Profile Views" />
+
+<br /><br />
+
+<img src="./assets/terminal-portrait.png" alt="vaibz@github:~$ ./portrait.sh" width="540" />
 
 </div>
 
@@ -73,7 +77,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 ###  GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Vaibhav-CD&theme=tokyonight&hide_border=true" height="165" alt="Vaibhav-CD's GitHub Streak" />
+  <img src="[https://streak-stats.demolab.com?user=Vaibhav-CD&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Vaibhav-CD&theme=tokyonight&hide_border=true)" height="165" alt="Vaibhav-CD's GitHub Streak" />
 </div>
 
 <div align="center"> "The world belongs to those who believe in their intelligence" - Vaibhav C D</div>
