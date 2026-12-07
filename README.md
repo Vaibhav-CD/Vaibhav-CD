@@ -70,7 +70,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Vaibhav-CD&theme=tokyonight&hide_border=true" height="165" alt="Vaibhav-CD's GitHub Streak" />
