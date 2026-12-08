@@ -3,7 +3,7 @@
 # Hi, I'm Vaibhav C D
 
 **B.Tech in Mathematics & Computing** · Minor in **Data Science & AI** @ **IIT Guwahati** 🇮🇳  
-Incoming **Advanced Developer Intern @ Samsung**
+Incoming **Advanced Developer Intern @ Samsung** 
 
 <img src="https://komarev.com/ghpvc/?username=Vaibhav-CD&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 
