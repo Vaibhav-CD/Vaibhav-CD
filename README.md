@@ -18,7 +18,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 -  **ATF 2025 Stage 2** (Top 8th percentile among 2.5L+ participants) · **PTC Coding Contest** 2nd Runner Up
 -  **Senior Secretary, DAAN Council 2026-27** — Outreach In-Charge for **[Dakshana Foundation](https://www.dakshana.org/dakshana_scholars/vaibhav-c-d/)** (NGO)
 
----
+--- 
 
 ###  Featured Projects
 - **[SmartINK](https://github.com/Vaibhav-CD/SmartINK)** — Spatial AI canvas combining digital ink with real-time math evaluation & Llama intelligence *(Meta AI Hackathon Shortlist)*
