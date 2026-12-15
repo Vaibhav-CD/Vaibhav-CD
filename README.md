@@ -24,7 +24,7 @@ Incoming **Advanced Developer Intern @ Samsung**
 - **[SmartINK](https://github.com/Vaibhav-CD/SmartINK)** — Spatial AI canvas combining digital ink with real-time math evaluation & Llama intelligence *(Meta AI Hackathon Shortlist)*
 - **[LearnSched](https://github.com/Vaibhav-CD/LearnSched)** — Adaptive OS CPU scheduler powered by Deep Q-Learning (`PyTorch` · `Gymnasium`)
 - **[FoodBuddy](https://bit.ly/FoodBuddy-copilot)** — AI-native food co-pilot with OCR & voice input (`React.js` · `Tesseract.js` · `Firebase` · `Gemini API`)
-- **[Heuristic Graph Resolution](https://bit.ly/MWIS-opti)** — Parallel C++ CHILS solver with `AVX2 SIMD` for NP-Hard MWIS on 200,000+ vertex graphs
+- **[Heuristic Graph Resolution](https://bit.ly/MWIS-opti)** — Parallel C++ CHILS solver with `AVX2 SIMD` for NP-Hard MWIS on 200,000+ vertex  graphs
 - **[Movie Rating Prediction](https://bit.ly/rating_prediction)** — Tuned `LightGBM` pipeline optimized via 100-trial `Optuna` Bayesian search
 
 ---
